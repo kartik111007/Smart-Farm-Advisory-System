@@ -145,7 +145,6 @@ DB_USER = "YOUR_MYSQL_USERNAME";
 DB_PASSWORD = "YOUR_MYSQL_PASSWORD";
 ```
 
-Use your actual local configuration values. Do not commit real passwords or Wi-Fi credentials to GitHub.
 
 **Note:** The JavaFX SDK library folder must be available at runtime through the module path. The MySQL Connector/J JAR must also be available on the application's classpath.
 
@@ -181,22 +180,6 @@ The `sensor_readings` table stores:
 | rain_raw | Raw rain sensor reading |
 | light_raw | Raw light sensor reading |
 | recorded_at | Date and time of record insertion |
-
-## Dashboard Preview
-
-Add actual screenshots of the running application below.
-
-<!-- Add JavaFX dashboard screenshot here -->
-
-<!-- Add sensor readings and advisory screenshot here -->
-
-<!-- Add MySQL database screenshot here -->
-
-## Hardware Setup
-
-Add a photograph of the completed ESP32 and sensor connections.
-
-<!-- Add actual hardware setup photograph here -->
 
 ## Calibration and Limitations
 
